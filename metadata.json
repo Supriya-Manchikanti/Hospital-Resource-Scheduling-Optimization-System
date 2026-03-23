@@ -1,0 +1,5 @@
+{
+  "name": "MedSync: Hospital Resource Optimizer",
+  "description": "A comprehensive hospital resource scheduling and optimization system with role-based access, real-time booking, and utilization analytics.",
+  "requestFramePermissions": []
+}
